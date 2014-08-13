@@ -2,4 +2,4 @@ This page lists applications known to have compatibility with S3Proxy and any co
 
 * [boto](https://github.com/boto/boto): `boto.connect_s3(aws_access_key_id = 'identity', aws_secret_access_key = 'credential', host = '127.0.0.1', port = 8080, is_secure=False, calling_format = boto.s3.connection.OrdinaryCallingFormat())`
 * [jclouds-cli](https://github.com/jclouds/jclouds-cli): `bin/jclouds-cli/bin/jclouds blobstore container-list --api s3 --endpoint http://127.0.0.1:8080 --identity identity --credential credential`
-* [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse): `echo identity:credential > passwd: chmod 600 passwd; s3fs foo gaulbackup -o url=http://127.0.0.1:8080 -o use_path_reqst_style -o passwd_file=passwd`
+* [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse): `echo identity:credential > passwd; chmod 600 passwd; s3fs bucketname dirname -o url=http://127.0.0.1:8080 -o use_path_request_style -o passwd_file=passwd`
