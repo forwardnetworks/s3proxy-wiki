@@ -1,8 +1,6 @@
-# S3Proxy compatibility list
-
 This page lists applications known to have compatibility with S3Proxy and any configuration needed to use them.  Usually one must explicitly set the endpoint, disable bucket-in-hostname, and use AWS signature v2.
 
-## [AWS Java SDK](http://aws.amazon.com/sdk-for-java/)
+### [AWS Java SDK](http://aws.amazon.com/sdk-for-java/)
 
 ```java
 AmazonS3Client client = new AmazonS3Client(
@@ -11,7 +9,7 @@ client.setEndpoint("http://127.0.0.1:8080");
 client.setS3ClientOptions(new S3ClientOptions().withPathStyleAccess(true));
 ```
 
-## [boto](https://github.com/boto/boto)
+### [boto](https://github.com/boto/boto)
 
 ```python
 boto.connect_s3(aws_access_key_id = 'identity',
@@ -19,20 +17,20 @@ boto.connect_s3(aws_access_key_id = 'identity',
     host = '127.0.0.1', port = 8080, is_secure = False,
     calling_format = boto.s3.connection.OrdinaryCallingFormat())
 ```
-## [fog](https://github.com/fog/fog)
+### [fog](https://github.com/fog/fog)
 
 ```ruby
 fog = Fog::Storage.new(provider: 'aws', endpoint: 'http://127.0.0.1:8080',
     path_style: true)
 ```
 
-## [jclouds-cli](https://github.com/jclouds/jclouds-cli)
+### [jclouds-cli](https://github.com/jclouds/jclouds-cli)
 
 ```
 jclouds blobstore container-list --api s3 --endpoint http://127.0.0.1:8080 --identity identity --credential credential
 ```
 
-## [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse)
+### [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse)
 
 ```bash
 echo identity:credential > passwd
