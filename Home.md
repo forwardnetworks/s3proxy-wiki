@@ -19,6 +19,12 @@ boto.connect_s3(aws_access_key_id = 'identity',
     host = '127.0.0.1', port = 8080, is_secure = False,
     calling_format = boto.s3.connection.OrdinaryCallingFormat())
 ```
+## [fog](https://github.com/fog/fog)
+
+```
+fog = Fog::Storage.new(provider: 'aws', endpoint: 'http://127.0.0.1:8080', path_style: true)
+```
+
 ## [jclouds-cli](https://github.com/jclouds/jclouds-cli)
 
 ```
