@@ -30,6 +30,18 @@ fog = Fog::Storage.new(provider: 'aws', endpoint: 'http://127.0.0.1:8080',
 jclouds blobstore container-list --api s3 --endpoint http://127.0.0.1:8080 --identity identity --credential credential
 ```
 
+### [s3cmd](http://s3tools.org/s3cmd)
+
+Sample `.s3cfg`:
+
+```
+[default]
+access_key = local-identity
+secret_key = local-credential
+host_base = localhost:8080
+host_bucket = %(bucket)s.localhost:8080
+```
+
 ### [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse)
 
 ```bash
