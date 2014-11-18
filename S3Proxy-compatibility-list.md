@@ -42,6 +42,18 @@ host_base = localhost:8080
 host_bucket = %(bucket)s.localhost:8080
 ```
 
+Also include this in your s3proxy.properties:
+
+```
+s3proxy.virtual-host=localhost
+```
+
+Additionally, you will need to make sure bucket.localhost is resolved to localhost:
+
+```
+127.0.0.1       bucket.localhost
+```
+
 ### [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse)
 
 ```bash
