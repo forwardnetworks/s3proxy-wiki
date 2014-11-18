@@ -57,7 +57,7 @@ Additionally, you will need to make sure bucket.localhost is resolved to localho
 ### [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse)
 
 ```bash
-echo identity:credential > passwd
+echo local-identity:local-credential > passwd
 chmod 600 passwd
 s3fs bucketname dirname -o url=http://127.0.0.1:8080 -o use_path_request_style -o passwd_file=passwd
 ```
