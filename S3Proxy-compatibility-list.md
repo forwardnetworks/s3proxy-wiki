@@ -54,6 +54,12 @@ Additionally, you will need to make sure bucket.localhost is resolved to localho
 127.0.0.1       bucket.localhost
 ```
 
+You can make *.localhost resolve to 127.0.0.1 if you use dnsmasq. For example with NetworkManager managed dnsmasq:
+
+```
+echo address=/localhost/127.0.0.1 | sudo tee /etc/NetworkManager/dnsmasq.d/localhost.conf
+```
+
 ### [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse)
 
 ```bash
