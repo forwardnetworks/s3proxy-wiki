@@ -34,6 +34,18 @@ jclouds blobstore container-list --api s3 --endpoint http://127.0.0.1:8080 --ide
 
 Sample `.s3cfg`:
 
+s3cmd 1.5.0 and newer support bucket-in-path:
+
+```
+[default]
+access_key = local-identity
+secret_key = local-credential
+host_base = localhost:8080
+host_bucket = localhost:8080
+```
+
+Previous to 1.5.0 you must use bucket-in-hostname:
+
 ```
 [default]
 access_key = local-identity
