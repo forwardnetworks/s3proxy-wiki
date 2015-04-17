@@ -4,7 +4,8 @@ This page lists applications known to have compatibility with S3Proxy and any co
 
 ```java
 AmazonS3Client client = new AmazonS3Client(
-    new BasicAWSCredentials("identity", "credential"), config);
+    new BasicAWSCredentials("identity", "credential"),
+    new ClientConfiguration().withSignerOverride("S3SignerType"));
 client.setEndpoint("http://127.0.0.1:8080");
 client.setS3ClientOptions(new S3ClientOptions().withPathStyleAccess(true));
 ```
