@@ -4,8 +4,8 @@ This page lists applications known to have compatibility with S3Proxy and any co
 
 ```
 $ aws configure
-AWS Access Key ID [********************]: local-identity
-AWS Secret Access Key [********************]: local-credential
+AWS Access Key ID [****]: local-identity
+AWS Secret Access Key [****]: local-credential
 Default region name [None]:
 Default output format [None]:
 
