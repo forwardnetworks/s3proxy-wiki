@@ -90,7 +90,7 @@ echo address=/localhost/127.0.0.1 | sudo tee /etc/NetworkManager/dnsmasq.d/local
 
 ### [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse)
 
-```bash
+```
 echo local-identity:local-credential > passwd
 chmod 600 passwd
 s3fs bucketname dirname \
