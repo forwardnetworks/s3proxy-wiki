@@ -10,6 +10,7 @@ Default region name [None]:
 Default output format [None]:
 
 $ aws s3 ls --endpoint-url http://127.0.0.1:8080
+```
 
 ### [AWS SDK for Java](http://aws.amazon.com/sdk-for-java/)
 
