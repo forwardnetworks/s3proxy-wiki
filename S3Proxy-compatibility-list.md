@@ -46,11 +46,9 @@ jclouds blobstore container-list --api s3 \
     --credential local-credential
 ```
 
-### [s3cmd](http://s3tools.org/s3cmd)
+### [s3cmd](http://s3tools.org/s3cmd) 1.5.0 and newer
 
 Sample `.s3cfg`:
-
-s3cmd 1.5.0 and newer support bucket-in-path:
 
 ```
 [default]
@@ -60,7 +58,9 @@ host_base = localhost:8080
 host_bucket = localhost:8080
 ```
 
-Previous to 1.5.0 you must use bucket-in-hostname:
+### [s3cmd](http://s3tools.org/s3cmd) before 1.5.0
+
+Sample `.s3cfg`:
 
 ```
 [default]
