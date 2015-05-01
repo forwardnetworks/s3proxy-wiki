@@ -1,5 +1,16 @@
 This page lists applications known to have compatibility with S3Proxy and any configuration needed to use them.  Usually one must explicitly set the endpoint, disable bucket-in-hostname, and use AWS signature v2.
 
+### [AWS CLI](http://aws.amazon.com/cli/)
+
+```
+$ aws configure
+AWS Access Key ID [********************]: local-identity
+AWS Secret Access Key [********************]: local-credential
+Default region name [None]:
+Default output format [None]:
+
+$ aws s3 ls --endpoint-url http://127.0.0.1:8080
+
 ### [AWS SDK for Java](http://aws.amazon.com/sdk-for-java/)
 
 ```java
