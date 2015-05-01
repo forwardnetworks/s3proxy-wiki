@@ -91,11 +91,11 @@ echo address=/localhost/127.0.0.1 | sudo tee /etc/NetworkManager/dnsmasq.d/local
 ### [s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse)
 
 ```
-echo local-identity:local-credential > passwd
-chmod 600 passwd
-s3fs bucketname dirname \
-    -o passwd_file=passwd \
-    -o sigv2 \
-    -o url=http://127.0.0.1:8080 \
-    -o use_path_request_style
+$ echo local-identity:local-credential > passwd
+$ chmod 600 passwd
+$ s3fs bucketname dirname \
+      -o passwd_file=passwd \
+      -o sigv2 \
+      -o url=http://127.0.0.1:8080 \
+      -o use_path_request_style
 ```
