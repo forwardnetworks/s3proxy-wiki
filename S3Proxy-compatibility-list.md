@@ -40,7 +40,10 @@ fog = Fog::Storage.new(provider: 'aws', endpoint: 'http://127.0.0.1:8080',
 ### [jclouds-cli](https://github.com/jclouds/jclouds-cli)
 
 ```
-jclouds blobstore container-list --api s3 --endpoint http://127.0.0.1:8080 --identity identity --credential credential
+jclouds blobstore container-list --api s3 \
+    --endpoint http://127.0.0.1:8080 \
+    --identity local-identity \
+    --credential local-credential
 ```
 
 ### [s3cmd](http://s3tools.org/s3cmd)
