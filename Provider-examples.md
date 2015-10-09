@@ -25,3 +25,19 @@ jclouds.api=swift
 jclouds.identity=test:tester
 jclouds.credential=testing
 ```
+
+### Softlayer
+
+An example using SoftLayer. (Working as of 2015-10-09 with S3Proxy 1.5.0-snapshot):
+
+```
+s3proxy.endpoint=http://localhost:8080
+s3proxy.authorization=aws-v2
+s3proxy.identity=local-identity
+s3proxy.credential=local-credential
+jclouds.provider=openstack-swift
+jclouds.endpoint=https://dal05.objectstorage.softlayer.net/auth/v1.0
+jclouds.identity=test:tester
+jclouds.credential=testing
+jclouds.keystone.credential-type=tempAuthCredentials
+```
