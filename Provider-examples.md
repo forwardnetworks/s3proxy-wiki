@@ -10,6 +10,20 @@ jclouds.identity=xxxxxxxxx
 jclouds.credential=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
+### Rackspace Cloud Files
+
+An example using a user-specified region:
+
+```
+s3proxy.endpoint=http://127.0.0.1:8080
+s3proxy.authorization=aws-v2
+s3proxy.identity=local-identity
+s3proxy.credential=local-credential
+jclouds.provider=rackspace-cloudfiles-us
+jclouds.identity=xxxxxxxxxxxxx
+jclouds.credential=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+jclouds.region=HKG
+```
 ### Swift (non-Keystone)
 
 An example using remote swift with non-keystone v1 auth (default accounts created with Swift-In-A-Box instructions):
