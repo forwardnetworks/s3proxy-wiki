@@ -7,6 +7,7 @@ Some storage backends do not support all the features of S3:
 ## Azure
 
 * limits container names to 63 characters and restricts character set to lowercase alphanumeric and dash
+* does not support object-level access control
 * does not allow arbitrary list markers, partially emulated by mapping the last key to the opaque marker
 * does not return ETag as an MD5 hash, instead returning opaque data
 
@@ -23,4 +24,5 @@ Some storage backends do not support all the features of S3:
 
 * does not support Content-Language headers
 * does not support deleting user metadata keys, only replacing them
+* does not support object-level access control
 * exposes multipart upload parts as regular keys
