@@ -24,6 +24,7 @@ Some storage backends do not support all the features of S3:
 ## OpenStack Swift
 
 * does not support Content-Language headers
+* does not support copying objects with the If-None-Match header
 * does not support deleting user metadata keys, only replacing them
 * does not support object-level access control
 * exposes multipart upload parts as regular keys
