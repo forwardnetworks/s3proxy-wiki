@@ -27,7 +27,7 @@ client.setS3ClientOptions(new S3ClientOptions().withPathStyleAccess(true));
 ```javascript
 var AWS = require('aws-sdk');
 var s3 = new AWS.S3({
-  endpoint: 'http://127.0.0.1:8081',
+  endpoint: 'http://127.0.0.1:8080',
   accessKeyId: 'local-identity',
   secretAccessKey: 'local-credential',
   s3ForcePathStyle: true
