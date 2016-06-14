@@ -12,6 +12,10 @@ Some storage backends do not support all the features of S3:
 * does not allow arbitrary list markers, partially emulated by mapping the last key to the opaque marker
 * does not return ETag as an MD5 hash, instead returning opaque data
 
+## B2
+
+* does not return ETag as an MD5 hash, instead returning SHA1 hash
+
 ## filesystem
 
 * does not support object metadata on Mac OS X, see [JDK-8030048](https://bugs.openjdk.java.net/browse/JDK-8030048)
