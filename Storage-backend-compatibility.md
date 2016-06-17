@@ -14,7 +14,13 @@ Some storage backends do not support all the features of S3:
 
 ## B2
 
+* bucket names must be between 6 and 50 characters and consistent of only letters, number, and hyphens
+* requires buffering put blobs and parts to disk to calculate SHA1 hash
 * does not return ETag as an MD5 hash, instead returning SHA1 hash
+* does not support blob-level access control
+* does not support conditional GET
+* does not support copies
+* does not support Content-Disposition, Content-Encoding, Content-Language, Content-MD5, or Expiry headers
 * multipart upload requires a minimum part size of 100 MB and at least 2 parts
 
 ## filesystem
