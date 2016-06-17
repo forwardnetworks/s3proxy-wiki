@@ -15,7 +15,7 @@ Some storage backends do not support all the features of S3:
 ## B2
 
 * does not return ETag as an MD5 hash, instead returning SHA1 hash
-* requires a minimum multipart upload size of 100 MB and a minimum of 2 parts
+* multipart upload requires a minimum part size of 100 MB and at least 2 parts
 
 ## filesystem
 
