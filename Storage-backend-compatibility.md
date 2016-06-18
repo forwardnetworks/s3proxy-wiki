@@ -25,6 +25,7 @@ Some storage backends do not support all the features of S3:
 
 ## filesystem
 
+* does not support listing in-progress multipart uploads
 * does not support object metadata on Mac OS X, see [JDK-8030048](https://bugs.openjdk.java.net/browse/JDK-8030048)
 
 ## Google Cloud Storage
