@@ -13,14 +13,13 @@ jclouds.credential=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ### Backblaze B2
 
 ```
-jclouds.provider=b2
-jclouds.identity=xxxxxxxxxxxx
-jclouds.credential=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
 s3proxy.endpoint=http://127.0.0.1:8081
 s3proxy.authorization=aws-v2
 s3proxy.identity=local-identity
 s3proxy.credential=local-credential
+jclouds.provider=b2
+jclouds.identity=xxxxxxxxxxxx
+jclouds.credential=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 ```
 
 ### Google Cloud Storage
