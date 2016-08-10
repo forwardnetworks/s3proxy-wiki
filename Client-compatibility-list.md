@@ -43,7 +43,7 @@ require 'aws-sdk'
 
 Aws.config.update({
     credentials: Aws::Credentials.new('identity', 'credential'),
-    endpoint: 'http://localhost:8081'
+    endpoint: 'http://localhost:8080'
 })
 ```
 
