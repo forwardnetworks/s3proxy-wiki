@@ -22,7 +22,7 @@ Some storage backends do not support all the features of S3:
 * does not support conditional GET
 * does not support copying objects
 * does not support Content-Disposition, Content-Encoding, Content-Language, Content-MD5, or Expiry headers
-* multipart upload requires a minimum part size of 100 MB and at least 2 parts
+* multipart upload requires at least 2 parts
 
 ## filesystem
 
