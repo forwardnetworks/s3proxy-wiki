@@ -44,3 +44,4 @@ Some storage backends do not support all the features of S3:
 * does not support listing in-progress multipart uploads
 * does not support object-level access control
 * exposes multipart upload parts as regular keys
+* multi-delete does not delete SLO segments
