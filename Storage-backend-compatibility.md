@@ -2,6 +2,7 @@ Some storage backends do not support all the features of S3:
 
 ## Atmos
 
+* does not return meaningful ETag
 * does not support multi-part upload
 
 ## Azure
