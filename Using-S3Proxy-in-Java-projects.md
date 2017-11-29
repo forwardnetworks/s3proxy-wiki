@@ -67,4 +67,4 @@ while (!s3Proxy.getState().equals(AbstractLifeCycle.STARTED)) {
 The S3Proxy Main class and unit tests demonstrate more complicated configurations:
 
 * https://github.com/andrewgaul/s3proxy/blob/master/src/main/java/org/gaul/s3proxy/Main.java
-* https://github.com/andrewgaul/s3proxy/blob/master/src/test/java/org/gaul/s3proxy/S3AwsSdkTest.java
+* https://github.com/andrewgaul/s3proxy/blob/master/src/test/java/org/gaul/s3proxy/AwsSdkTest.java
