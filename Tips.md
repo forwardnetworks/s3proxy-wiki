@@ -28,3 +28,9 @@ Trace logging shows the client requests and server responses:
 ```
 java -DLOG_LEVEL=trace -jar s3proxy.jar
 ```
+
+Emit storage backend requests and responses:
+
+```
+java -DLOG_LEVEL=trace -Djclouds.wire=debug -jar s3proxy.jar
+```
