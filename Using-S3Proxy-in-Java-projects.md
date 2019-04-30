@@ -35,7 +35,7 @@ Sonatype also provides pre-release snapshots:
 <dependency>
     <groupId>org.gaul</groupId>
     <artifactId>s3proxy</artifactId>
-    <version>1.6.1-SNAPSHOT</version>
+    <version>1.6.2-SNAPSHOT</version>
 </dependency>
 ```
 
@@ -66,12 +66,12 @@ while (!s3Proxy.getState().equals(AbstractLifeCycle.STARTED)) {
 
 The S3Proxy Main class and unit tests demonstrate more complicated configurations:
 
-* https://github.com/andrewgaul/s3proxy/blob/master/src/main/java/org/gaul/s3proxy/Main.java
-* https://github.com/andrewgaul/s3proxy/blob/master/src/test/java/org/gaul/s3proxy/AwsSdkTest.java
+* https://github.com/gaul/s3proxy/blob/master/src/main/java/org/gaul/s3proxy/Main.java
+* https://github.com/gaul/s3proxy/blob/master/src/test/java/org/gaul/s3proxy/AwsSdkTest.java
 
-## S3Proxy Junit Rule
+## S3Proxy JUnit Rule
 
-The S3Proxy Junit Rule provides a way to write JUnit tests for classes that require the S3 API without  actually using S3. It utilizes S3Proxy under the covers to provide a "bare minimum", easy to use version of S3 that plugs into the JUnit lifecycle by starting the proxy before each test and shutting it down afterwards.
+The S3Proxy JUnit Rule provides a way to write JUnit tests for classes that require the S3 API without  actually using S3. It utilizes S3Proxy under the covers to provide a "bare minimum", easy to use version of S3 that plugs into the JUnit lifecycle by starting the proxy before each test and shutting it down afterwards.
 
 ### Example 
 ```java
