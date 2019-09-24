@@ -24,8 +24,6 @@ client.setS3ClientOptions(new S3ClientOptions().withPathStyleAccess(true));
 
 ### [AWS SDK for Hadoop/Spark](https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-aws)
 
-An example
-
 ```java
 sc.hadoopConfiguration.set("fs.s3a.impl", "org.apache.hadoop.fs.s3a.S3AFileSystem")
 sc.hadoopConfiguration.set("fs.s3a.endpoint", "127.0.0.1:4242")
