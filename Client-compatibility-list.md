@@ -22,6 +22,25 @@ client.setEndpoint("http://127.0.0.1:8080");
 client.setS3ClientOptions(new S3ClientOptions().withPathStyleAccess(true));
 ```
 
+### [AWS SDK for Hadoop/Spark](https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-aws)
+
+An example
+
+```java
+sc.hadoopConfiguration.set("fs.s3a.impl", "org.apache.hadoop.fs.s3a.S3AFileSystem")
+sc.hadoopConfiguration.set("fs.s3a.endpoint", "127.0.0.1:4242")
+sc.hadoopConfiguration.set("fs.s3a.connection.ssl.enabled", "false") // if no SSL suppport
+// if user/password access
+sc.hadoopConfiguration.set("fs.s3a.aws.credentials.provider", "org.apache.hadoop.fs.s3a.SimpleAWSCredentialsProvider")
+sc.hadoopConfiguration.set("fs.s3a.access.key", "local-identity")
+sc.hadoopConfiguration.set("fs.s3a.secret.key", "local-credential")
+// if anonymous access
+sc.hadoopConfiguration.set("fs.s3a.aws.credentials.provider", "org.apache.hadoop.fs.s3a.AnonymousAWSCredentialsProvider")
+```
+
+With latest `hadoop-aws` jar, you need to set `s3proxy.authorization=aws-v2-or-v4` in the s3proxy configuration.
+
+
 ### [AWS SDK for JavaScript in node.js](https://aws.amazon.com/sdk-for-node-js/)
 
 ```javascript
