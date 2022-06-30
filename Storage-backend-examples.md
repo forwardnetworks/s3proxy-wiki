@@ -1,4 +1,4 @@
-### Azure Blob
+### Azure Blob - Key
 
 ```
 s3proxy.endpoint=http://127.0.0.1:8080
