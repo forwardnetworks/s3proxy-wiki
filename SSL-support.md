@@ -1,4 +1,4 @@
-S3Proxy has TLS support working both with Docker or without Docker. 
+S3Proxy has SSL support working both with Docker or without Docker. 
 
 You first need to [configure a keystore](http://wiki.eclipse.org/Jetty/Howto/Configure_SSL#Generating_Keys_and_Certificates_with_JDK_keytool) holding your certificates and pass it to S3Proxy.
 
