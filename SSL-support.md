@@ -20,7 +20,7 @@ $ keytool -exportcert -keystore keystore.jks -alias aws -rfc > aws.crt
 $ keytool -keystore $JAVA_HOME/jre/lib/security/cacerts -import -alias aws -file aws.crt -trustcacerts
 ```
 
-## TLS without Docker
+## SSL without Docker
 
 S3Proxy can listen on HTTPS by setting the `secure-endpoint` An example:
 
@@ -30,7 +30,7 @@ s3proxy.keystore-path=keystore.jks
 s3proxy.keystore-password=password
 ```
 
-## TLS with Docker
+## SSL with Docker
 
 You need to configure the following environment variables:
 
@@ -38,7 +38,7 @@ You need to configure the following environment variables:
 * `S3PROXY_KEYSTORE_PATH` ;
 * `S3PROXY_KEYSTORE_PASSWORD`.
 
-## TLS with Kubernetes
+## SSL with Kubernetes
 
 You need to create or update the secret with your S3Proxy configuration, example:
 
