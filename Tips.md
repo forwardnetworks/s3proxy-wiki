@@ -4,8 +4,8 @@ Specify client authentication in the properties file like so:
 
 ```
 s3proxy.authorization=aws-v4
-s3proxy.identity=FIXME-access-key-here
-s3proxy.credential=FIXME-secret-key-here
+s3proxy.identity=<access-key>
+s3proxy.credential=<secret-key>
 ```
 
 Authentication misconfiguration can cause spurious client failures.  Ensure that you have NTP enabled on all machines.  If all else fails you can disable s3proxy authentication via:
