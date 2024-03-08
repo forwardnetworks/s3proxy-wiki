@@ -29,3 +29,7 @@ Second properties file:
 
 This allows the clients to access the bucket "data" in both backends, while
 using the same s3proxy credentials.
+
+Start s3proxy with:
+
+    s3proxy --properties file1.conf --properties file2.conf
