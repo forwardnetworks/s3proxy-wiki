@@ -39,12 +39,10 @@ Shows that the object has been created to the target storage class.
 
 The mapping between JCloud tier and S3 storage class is outlined here 
 
-```
-         case STANDARD: return StorageClass.STANDARD;
-         case INFREQUENT: return StorageClass.STANDARD_IA;
-         case COOL: return StorageClass.STANDARD_IA;
-         case COLD: return StorageClass.GLACIER_IR;
-         case ARCHIVE: return StorageClass.DEEP_ARCHIVE;
-```
-
-
+| Cloud Tier | S3 Storage class |
+|------------|------------------|
+| STANDARD   | STANDARD         |
+| INFREQUENT | STANDARD_IA      |
+| COOL       | STANDARD_IA      |
+| COLD       | GLACIER_IR       |
+| ARCHIVE    | DEEP_ARCHIVE     |
