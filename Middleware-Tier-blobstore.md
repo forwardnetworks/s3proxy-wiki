@@ -43,6 +43,4 @@ The mapping between JCloud tier and S3 storage class is outlined here
 |------------|------------------|
 | STANDARD   | STANDARD         |
 | INFREQUENT | STANDARD_IA      |
-| COOL       | STANDARD_IA      |
-| COLD       | GLACIER_IR       |
 | ARCHIVE    | DEEP_ARCHIVE     |
