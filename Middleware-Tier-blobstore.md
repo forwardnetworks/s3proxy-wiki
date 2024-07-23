@@ -50,10 +50,6 @@ The output
 
 Shows that the object has been created to the target storage class. 
 
-The mapping between JCloud tier and S3 storage class is outlined here 
+The possible value for s3proxy.storage-class-blobstore is STANDARD, STANDARD_IA, GLACIER and DEEP_ARCHIVE.
 
-| Cloud Tier | S3 Storage class |
-|------------|------------------|
-| STANDARD   | STANDARD         |
-| INFREQUENT | STANDARD_IA      |
-| ARCHIVE    | DEEP_ARCHIVE     |
+
