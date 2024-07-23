@@ -2,15 +2,28 @@ Some tools are configured to write to s3 with no option to configure the [storag
 
 Here is an example configuration used by a tools that do not support storageClass for writing to aws S3 using the standard-ia class.
 
+Create the s3proxy.properties file 
 ```
+s3proxy.storage-class-blobstore=STANDARD_IA
 s3proxy.endpoint=http://127.0.0.1:8080
 s3proxy.authorization=aws-v2-or-v4
 s3proxy.identity=local-identity
 s3proxy.credential=local-credential
-s3proxy.tier-blobstore=INFREQUENT
 jclouds.provider=aws-s3
-jclouds.identity=XXXXXXXXXXXXXX
-jclouds.credential=YYYYYYYYYYYYYYYY
+jclouds.identity=AKIAXXXXXXXXXXXXXXXXXX
+jclouds.credential=YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
+```
+
+Start the s3proxy service
+```
+./s3proxy --properties s3proxy.properties
+```
+
+You'll see at the beginning of the logs the corresponding mapping 
+```
+Using storage class override backend
+Configuration storage class: STANDARD_IA
+Mapping storage storage class to: STANDARD_IA
 ```
 
 Then with this configuration you can run this test 
