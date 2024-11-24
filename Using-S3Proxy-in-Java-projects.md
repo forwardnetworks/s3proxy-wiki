@@ -6,7 +6,7 @@ Java projects can include the latest S3Proxy release via Maven artifacts:
 <dependency>
     <groupId>org.gaul</groupId>
     <artifactId>s3proxy</artifactId>
-    <version>1.7.1</version>
+    <version>2.4.1</version>
 </dependency>
 ```
 
