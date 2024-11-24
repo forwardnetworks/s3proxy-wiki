@@ -1,5 +1,7 @@
 ### Azure Blob - Key
 
+This backend uses jclouds and only supports static key authorization.
+
 ```
 s3proxy.endpoint=http://0.0.0.0:8080
 s3proxy.authorization=aws-v2-or-v4
