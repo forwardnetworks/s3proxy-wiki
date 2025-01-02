@@ -1,3 +1,18 @@
+### AWS S3 - Managed Identity
+
+S3Proxy supports [IAM roles for service accounts](https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html). By setting the environment variables `AWS_ROLE_ARN` and `AWS_WEB_IDENTITY_TOKEN_FILE`, S3Proxy will automatically use these to assume the role with web identity as the credential provider.
+
+```
+s3proxy.endpoint=http://0.0.0.0:8080
+s3proxy.authorization=aws-s3
+s3proxy.identity=local-identity
+s3proxy.credential=local-credential
+jclouds.provider=aws-s3
+jclouds.endpoint=https://s3.xxx.amazonaws.com
+jclouds.identity=
+jclouds.credential=
+```
+
 ### Azure Blob - Key
 
 This backend uses jclouds and only supports static key authorization.
