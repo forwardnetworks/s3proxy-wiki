@@ -28,6 +28,11 @@ Some storage backends do not support all the features of S3:
 * does not support Content-Disposition, Content-Encoding, Content-Language, Content-MD5, or Expiry headers
 * multipart upload requires at least 2 parts
 
+## Cloudflare (using s3 adapter)
+
+* requires signature v4, add `jclouds.s3.signer-version=4` to your config.
+* does not support STREAMING-AWS4-HMAC-SHA256-PAYLOAD, thus uploading content does not work.
+
 ## filesystem
 
 * does not support object metadata on Mac OS X, see [JDK-8030048](https://bugs.openjdk.java.net/browse/JDK-8030048)
