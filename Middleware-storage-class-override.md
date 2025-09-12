@@ -24,8 +24,8 @@ Then with this configuration you can run this test
 export AWS_ACCESS_KEY_ID=local-identity
 export AWS_SECRET_ACCESS_KEY=local-credential
 echo "put me in test" > test.txt
-aws s3 --endpoint-url http://127.0.0.1:8080 cp test.txt s3://mcourcy-testia/test.txt
-aws  s3api head-object --endpoint-url http://127.0.0.1:8080 --bucket mcourcy-testia --key test.txt
+aws s3 --endpoint-url http://127.0.0.1:8080 cp test.txt s3://BUCKETNAME/test.txt
+aws s3api head-object --endpoint-url http://127.0.0.1:8080 --bucket BUCKETNAME --key test.txt
 ```
 
 The output

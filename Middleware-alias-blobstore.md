@@ -1,4 +1,4 @@
-S3Proxy can use an alias for a backend container. This may be helpful to preserve bucket names when switching backends, for example. The alternate name can be specified as follows:
+S3Proxy can use an alias for a backend bucket. This may be helpful to preserve bucket names when switching backends, for example. The alternate name can be specified as follows:
 ```
 s3proxy.alias-blobstore.content=backend-data
 ```

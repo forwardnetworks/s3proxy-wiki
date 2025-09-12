@@ -27,7 +27,7 @@ client.setS3ClientOptions(new S3ClientOptions().withPathStyleAccess(true));
 ```java
 sc.hadoopConfiguration.set("fs.s3a.impl", "org.apache.hadoop.fs.s3a.S3AFileSystem")
 sc.hadoopConfiguration.set("fs.s3a.endpoint", "127.0.0.1:4242")
-sc.hadoopConfiguration.set("fs.s3a.connection.ssl.enabled", "false") // if no SSL suppport
+sc.hadoopConfiguration.set("fs.s3a.connection.ssl.enabled", "false") // if no SSL support
 // if user/password access
 sc.hadoopConfiguration.set("fs.s3a.aws.credentials.provider", "org.apache.hadoop.fs.s3a.SimpleAWSCredentialsProvider")
 sc.hadoopConfiguration.set("fs.s3a.access.key", "local-identity")

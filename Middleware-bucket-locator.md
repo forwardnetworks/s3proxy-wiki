@@ -1,8 +1,8 @@
 s3proxy can be configured to select the backend by the bucket names. Each bucket
 for the backend must be specified in the properties file. Example:
 
-    s3proxy.bucket-locator.1=container1
-    s3proxy.bucket-locator.2=container2
+    s3proxy.bucket-locator.1=bucket1
+    s3proxy.bucket-locator.2=bucket2
 
 The indexing 1, 2, etc is only to differentiate the bucket entries. The `bucket-locator` middleware supports glob syntax for bucket names.
 

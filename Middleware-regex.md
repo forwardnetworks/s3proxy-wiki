@@ -20,7 +20,7 @@ s3proxy.regex-blobstore.match.type_partition=^prefix/(\\w+)/(\\d{4})/(\\d{2})/(\
 s3proxy.regex-blobstore.replace.type_partition=prefix/date=$2-$3-$4/type=$1/$5
 ```
 
-will rewrite blob name from:
+will rewrite key name from:
 
 ```
 prefix/test/2023/01/01/test.txt

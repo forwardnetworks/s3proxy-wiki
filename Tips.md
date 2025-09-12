@@ -18,10 +18,10 @@ s3proxy.authorization=none
 
 You can use `curl` to debug s3proxy when authentication is disabled (see above):
 
-* list containers in a storage account: `curl http://<proxy>/`
-* list blobs in a container: `curl http://<proxy>/<containername>`
-* add a new container: `curl -X PUT http://<proxy>/<newcontainername>`
-* add a new blob to a container: `curl -X PUT -T <filename> http://<proxy>/<containername>/<newblobname>`
+* list buckets in a storage account: `curl http://<proxy>/`
+* list blobs in a bucket: `curl http://<proxy>/<bucketname>`
+* add a new bucket: `curl -X PUT http://<proxy>/<newbucketname>`
+* add a new blob to a bucket: `curl -X PUT -T <filename> http://<proxy>/<bucketname>/<newblobname>`
 
 # Logging
 
