@@ -6,7 +6,7 @@ Java projects can include the latest S3Proxy release via Maven artifacts:
 <dependency>
     <groupId>org.gaul</groupId>
     <artifactId>s3proxy</artifactId>
-    <version>2.6.0</version>
+    <version>2.8.0</version>
 </dependency>
 ```
 
@@ -14,13 +14,6 @@ Sonatype also provides pre-release snapshots:
 
 ```xml
 <repositories>
-    <repository>
-        <id>apache-snapshots</id>
-        <url>https://repository.apache.org/content/repositories/snapshots</url>
-        <snapshots>
-            <enabled>true</enabled>
-        </snapshots>
-    </repository>
     <repository>
         <id>sonatype-snapshots</id>
         <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
@@ -35,7 +28,7 @@ Sonatype also provides pre-release snapshots:
 <dependency>
     <groupId>org.gaul</groupId>
     <artifactId>s3proxy</artifactId>
-    <version>2.6.1-SNAPSHOT</version>
+    <version>2.9.0-SNAPSHOT</version>
 </dependency>
 ```
 
